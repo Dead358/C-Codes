@@ -1,0 +1,26 @@
+# depslib dependency file v1.0
+1795359111 source:c:\users\gustavo\onedrive\documentos\trabalhos\alog\jokenpo\jokenpo\batalha.c
+	<stdlib.h>
+	<stdio.h>
+	<time.h>
+
+1795359111 source:c:\users\gustavo\onedrive\documentos\trabalhos\alog\jokenpo\jokenpo\lojanova.c
+	<stdlib.h>
+	<stdio.h>
+
+1795359111 source:c:\users\gustavo\onedrive\documentos\trabalhos\alog\jokenpo\jokenpo\main.c
+	<stdlib.h>
+	<stdio.h>
+	<time.h>
+
+1795359111 source:c:\users\gustavo\onedrive\documentos\trabalhos\alog\jokenpo\jokenpo\newanimacao.c
+	<stdio.h>
+	<stdlib.h>
+	<conio.h>
+	<windows.h>
+
+1795359681 source:c:\users\gustavo\onedrive\documentos\trabalhos\alog\jokenpo\jokenpo\quicksrt.c
+	<stdlib.h>
+	<stdio.h>
+	<time.h>
+
