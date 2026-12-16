@@ -9,8 +9,8 @@ Ele serve como portifólio demonstrando as minhas capacidades com a linguagem C 
 
 ## Ferramentas utilizadas:
 
-Linguagem C,
-Code:Blocks,
-Visual Code,
-GCC.
+  Linguagem C,
+  Code:Blocks,
+  Visual Code,
+  GCC.
 ---
