@@ -27,7 +27,7 @@ Para os interessados no codigo do jogo acesse: "gamefiles\codes".
 O projeto foi *desenvolvido na IDE Code::Blocks*, utilizando suas configurações de compilação e linkagem.
 A compilação em outras IDEs, como o Visual Studio Code, pode exigir configurações adicionais.
 
-<br><br>
+<br><br><br><br><br>
 
 # Jokenpo RPG
 
