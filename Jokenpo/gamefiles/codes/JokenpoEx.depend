@@ -1,0 +1,76 @@
+# depslib dependency file v1.0
+1795359111 source:c:\users\gustavo\onedrive\documentos\trabalhos\alog\jokenpo\jokenpo\batalha.c
+	<stdlib.h>
+	<stdio.h>
+	<time.h>
+
+1795359111 source:c:\users\gustavo\onedrive\documentos\trabalhos\alog\jokenpo\jokenpo\lojanova.c
+	<stdlib.h>
+	<stdio.h>
+
+1795359111 source:c:\users\gustavo\onedrive\documentos\trabalhos\alog\jokenpo\jokenpo\main.c
+	<stdlib.h>
+	<stdio.h>
+	<time.h>
+
+1795359111 source:c:\users\gustavo\onedrive\documentos\trabalhos\alog\jokenpo\jokenpo\newanimacao.c
+	<stdio.h>
+	<stdlib.h>
+	<conio.h>
+	<windows.h>
+
+1795359681 source:c:\users\gustavo\onedrive\documentos\trabalhos\alog\jokenpo\jokenpo\quicksrt.c
+	<stdlib.h>
+	<stdio.h>
+	<time.h>
+
+1795359111 source:c:\users\gustavo\onedrive\documentos\vscode\trabalhos\alog\jokenpo\jokenpo\batalha.c
+	<stdlib.h>
+	<stdio.h>
+	<time.h>
+
+1795359111 source:c:\users\gustavo\onedrive\documentos\vscode\trabalhos\alog\jokenpo\jokenpo\lojanova.c
+	<stdlib.h>
+	<stdio.h>
+
+1795359111 source:c:\users\gustavo\onedrive\documentos\vscode\trabalhos\alog\jokenpo\jokenpo\newanimacao.c
+	<stdio.h>
+	<stdlib.h>
+	<conio.h>
+	<windows.h>
+
+1795359681 source:c:\users\gustavo\onedrive\documentos\vscode\trabalhos\alog\jokenpo\jokenpo\quicksrt.c
+	<stdlib.h>
+	<stdio.h>
+	<time.h>
+
+1796055217 source:c:\users\gustavo\onedrive\documentos\vscode\trabalhos\alog\jokenpo\jokenpo\main.c
+	<stdlib.h>
+	<stdio.h>
+	<time.h>
+
+1795359111 source:c:\users\gustavo\onedrive\documentos\vscode\trabalhos\alog\jokenpo\game files\batalha.c
+	<stdlib.h>
+	<stdio.h>
+	<time.h>
+
+1795359111 source:c:\users\gustavo\onedrive\documentos\vscode\trabalhos\alog\jokenpo\game files\lojanova.c
+	<stdlib.h>
+	<stdio.h>
+
+1797439124 source:c:\users\gustavo\onedrive\documentos\vscode\trabalhos\alog\jokenpo\game files\main.c
+	<stdlib.h>
+	<stdio.h>
+	<time.h>
+
+1795359111 source:c:\users\gustavo\onedrive\documentos\vscode\trabalhos\alog\jokenpo\game files\newanimacao.c
+	<stdio.h>
+	<stdlib.h>
+	<conio.h>
+	<windows.h>
+
+1796055713 source:c:\users\gustavo\onedrive\documentos\vscode\trabalhos\alog\jokenpo\game files\quicksrt.c
+	<stdlib.h>
+	<stdio.h>
+	<time.h>
+
