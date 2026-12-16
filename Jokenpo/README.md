@@ -17,37 +17,19 @@ Este código foi atualizado a última vez em **22/11/2026**.
 
 Ele é uma colaboração entre os alunos:
 
-Gustavo Ferreira
+| Gustavo Ferreira | Lucas Couto Daniel Nobre da Silva |
 
-GitHub: https://github.com/Dead358
-
-
-
-Lucas Couto Daniel Nobre da Silva
-
-GitHub: https://github.com/LucasNobreS
-
-
+| GitHub: https://github.com/Dead358 | GitHub: https://github.com/LucasNobreS |
 
 ---
-
-
 
 ## SOBRE O PROJETO
 
-
-
 Este é um projeto simples de RPG Jokenpo onde você enfrenta três inimigos em sucessão para chegar em uma loja, a quantidade de inimigos por sessão é definida dentro do código não antes do jogo. Os atributos (hp e dano) são definidos previamente de forma aleatória para todos os inimigos e jogadores, entretanto a ordem de enfrentar os inimigos sempre será do forte para o mais fraco.
-
-
 
 ---
 
-
-
 ## COMO EXECUTAR?
-
-
 
 Para executar o jogo simplesmente execute o "JOKENPO RPG.exe" incluso na mesma pasta do "README.md".
 
