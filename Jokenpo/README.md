@@ -1,4 +1,4 @@
-# 🇧🇷 PT-BR Version
+# README em PT-BR 
 
 Este projeto foi criado para a aula de Linguagem de programação do segundo semestre do curso de Análise e Desenvolvimento de Sistemas da faculdade FATEC-SOROCABA
 
@@ -35,7 +35,7 @@ A compilação em outras IDEs, como o Visual Studio Code, pode exigir configura�
 
 <br><br><br><br><br>
 
-# :flag_us: English version
+# :README in english
 
 # Jokenpo RPG
 
