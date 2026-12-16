@@ -35,7 +35,7 @@ A compilação em outras IDEs, como o Visual Studio Code, pode exigir configura�
 
 <br><br><br><br><br>
 
-# :README in english
+# README in english
 
 # Jokenpo RPG
 
