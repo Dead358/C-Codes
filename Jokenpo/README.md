@@ -21,7 +21,7 @@ Este é um projeto simples de RPG Jokenpo onde você enfrenta três inimigos em 
 
 ## COMO EXECUTAR?
 
-Para executar o jogo simplesmente execute o "JOKENPO RPG.exe" incluso na mesma pasta do "README.md".
+Para executar o jogo simplesmente execute o "JOKENPO RPG.lnk" incluso na mesma pasta do "README.md".
 
 Para os interessados no codigo do jogo acesse: "gamefiles\codes".
 
