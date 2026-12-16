@@ -1,4 +1,4 @@
-# :flag_br: PT-BR Version
+# 🇧🇷 PT-BR Version
 
 Este projeto foi criado para a aula de Linguagem de programação do segundo semestre do curso de Análise e Desenvolvimento de Sistemas da faculdade FATEC-SOROCABA
 
