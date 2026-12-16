@@ -9,7 +9,7 @@ Este código foi atualizado a última vez em **22/11/2026**.
 ---
 
 
-			##DESENVOLVEDORES
+##DESENVOLVEDORES
 
 
 
@@ -33,7 +33,7 @@ GitHub: https://github.com/LucasNobreS
 
 
 
-			       ##SOBRE O PROJETO
+##SOBRE O PROJETO
 
 
 
@@ -45,7 +45,7 @@ Este é um projeto simples de RPG Jokenpo onde você enfrenta três inimigos em 
 
 
 
-				## COMO EXECUTAR?
+## COMO EXECUTAR?
 
 
 
@@ -60,4 +60,4 @@ O projeto foi *desenvolvido na IDE Code::Blocks*, utilizando suas configuraçõe
 
 
 A compilação em outras IDEs, como o Visual Studio Code, pode exigir configurações adicionais.
-**============================================================================================** 
+---
