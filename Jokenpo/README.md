@@ -1,25 +1,15 @@
 Este projeto foi criado para a aula de Linguagem de programação do segundo semestre do curso de Análise e Desenvolvimento de Sistemas da faculdade FATEC-SOROCABA
 
-
-
 Este código foi atualizado a última vez em **22/11/2026**.
-
-
-
 ---
 
-
 ## DESENVOLVEDORES
-
-
-
-
 
 Ele é uma colaboração entre os alunos:
 
 | Gustavo Ferreira | Lucas Couto Daniel Nobre da Silva |
-
-| GitHub: https://github.com/Dead358 | GitHub: https://github.com/LucasNobreS |
+|:---:|:---:|
+| [GitHub](https://github.com/Dead358) | [GitHub](https://github.com/LucasNobreS) |
 
 ---
 
@@ -36,11 +26,7 @@ Para executar o jogo simplesmente execute o "JOKENPO RPG.exe" incluso na mesma p
 Para os interessados no codigo do jogo acesse: "gamefiles\codes".
 
 
-
 O projeto foi *desenvolvido na IDE Code::Blocks*, utilizando suas configurações de compilação e linkagem.
-
-
-
 A compilação em outras IDEs, como o Visual Studio Code, pode exigir configurações adicionais.
 
 ---
