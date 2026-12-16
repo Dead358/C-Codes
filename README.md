@@ -4,4 +4,13 @@ Ele serve como portifólio demonstrando as minhas capacidades com a linguagem C 
 
 ## Atualmente possui os seguintes projetos:
 
--Jokenpo: É um RPG jokenpo feito em 22/11/2026
+- Jokenpo: É um RPG jokenpo feito em 22/11/2026
+- W.I.P
+
+## Ferramentas utilizadas:
+
+Linguagem C,
+Code:Blocks,
+Visual Code,
+GCC.
+---
